@@ -1,4 +1,3 @@
-## Overview
 Two main portals:
  + admin portal
  + user portal
