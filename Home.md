@@ -1,4 +1,6 @@
-Welcome to the er-system wiki!
+## Overview
 
-
-as
+### Main features
+Two main portals:
+ + admin portal
+ + user portal
