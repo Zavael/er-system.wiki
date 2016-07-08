@@ -5,8 +5,10 @@ Two main portals:
 ### User portal
  + login page as welcome screen
  + employee profile
- + project overview
+ + my reviews
  + review detail
+ + my/all projects
+ + project reviews
 
 ### Admin portal
  + login page as welcome screen
