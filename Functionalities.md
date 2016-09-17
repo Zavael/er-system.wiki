@@ -26,7 +26,7 @@ Colleague is a relation between two employees that work on same project
  + manage supervisors - add, edit, assign employees, remove
 
 # Services
-POST /users
-GET /projects
-POST /projects
-PUT /api/projects/{projectId}
+ + POST /users
+ + GET /projects
+ + POST /projects
+ + PUT /api/projects/{projectId}
