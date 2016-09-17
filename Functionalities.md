@@ -1,3 +1,4 @@
+# Roles
 Colleague is a relation between two employees that work on same project
 ## Employee
  + view own profile
@@ -23,3 +24,9 @@ Colleague is a relation between two employees that work on same project
  + set up AD connection to get employeees
  + manage employees - add, edit, remove
  + manage supervisors - add, edit, assign employees, remove
+
+# Services
+POST /users
+GET /projects
+POST /projects
+PUT /api/projects/{projectId}
