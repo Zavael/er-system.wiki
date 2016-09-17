@@ -28,5 +28,5 @@ Colleague is a relation between two employees that work on same project
 # Services
  + POST /users
  + GET /projects
- + POST /projects
+ + POST /api/projects
  + PUT /api/projects/{projectId}
