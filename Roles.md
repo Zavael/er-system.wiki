@@ -1,4 +1,3 @@
-## Roles:
 * Admin role
 * Supervisor role - enhanced employee role
 * Employee role
