@@ -1,5 +1,3 @@
-# Roles
-Colleague is a relation between two employees that work on same project
 ## Employee
  + view own profile
  + view own projects/details
