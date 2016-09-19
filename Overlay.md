@@ -1,6 +1,5 @@
-Two main portals:
- + admin portal
- + user portal
++ admin portal
++ user portal
 
 ### User portal
  + login page as welcome screen
