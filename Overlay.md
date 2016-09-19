@@ -9,6 +9,8 @@ Two main portals:
  + review detail
  + my/all projects
  + project reviews
+#### Supervisor
+ + additional capabilities and access rights
 
 ### Admin portal
  + login page as welcome screen
