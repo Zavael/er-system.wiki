@@ -15,15 +15,16 @@ Colleague is a relation between two employees that work on same project
 
 ## Supervisor
  + approve reviews with publishing consequence
- + view/print project profile
- + view/print employee profile
  + add conclusion or outcome to reviews
- + close review with conclusion?
+   - close review with conclusion?
+ + manage projects - assign employees, view/print project profile
+ + view/print employee profile
 
 ## Administrator
  + set up AD connection to get employeees
- + manage employees - add, edit, remove
+ + manage employees - add?, edit, remove?
  + manage supervisors - add, edit, assign employees, remove
+ + manage projects - add/edit/remove
 
 # Services
  + POST /users
